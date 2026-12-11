@@ -1,0 +1,16 @@
+[
+  {"id":"historical-receipt","as_of":"2025-06-30","question":"What is the travel expense receipt threshold?","citation":{"document":"travel-expense","effective":"2025-01-01","section":"receipt-threshold"},"contains":"30 credits"},
+  {"id":"effective-boundary","as_of":"2025-07-01","question":"What is the travel expense receipt threshold?","citation":{"document":"travel-expense","effective":"2025-07-01","section":"receipt-threshold"},"contains":"50 credits"},
+  {"id":"claim-deadline","as_of":"2025-09-02","question":"What is the travel expense claim deadline?","citation":{"document":"travel-expense","effective":"2025-07-01","section":"claim-deadline"},"contains":"21 calendar days"},
+  {"id":"near-typo","as_of":"2025-09-02","question":"What is the travel expense reciept threshold?","citation":{"document":"travel-expense","effective":"2025-07-01","section":"receipt-threshold"},"contains":"50 credits"},
+  {"id":"notice-alias","as_of":"2025-09-02","question":"When should a severity-one incident notification reach the on-call coordinator?","citation":{"document":"incident-response","effective":"2025-03-01","section":"notice-clock"},"contains":"30 minutes"},
+  {"id":"snapshot-retention","as_of":"2025-09-02","question":"How long are daily backup snapshots retained?","citation":{"document":"backup-policy","effective":"2025-02-01","section":"snapshot-retention"},"contains":"35 calendar days"},
+  {"id":"access-approval","as_of":"2025-09-02","question":"Which owner handles access request approval?","citation":{"document":"access-review","effective":"2025-01-01","section":"approval-owner"},"contains":"system owner"},
+  {"id":"refund-window","as_of":"2025-09-02","question":"What is the merchandise refund window?","citation":{"document":"merchandise-return","effective":"2025-04-15","section":"refund-window"},"contains":"10 days"},
+  {"id":"event-capacity","as_of":"2025-09-02","question":"What is the workshop room capacity?","citation":{"document":"event-registration","effective":"2025-02-01","section":"capacity"},"contains":"24 attendees"},
+  {"id":"future-policy","as_of":"2025-02-26","question":"When must a severity-one incident notice reach the coordinator?","citation":null},
+  {"id":"not-in-corpus","as_of":"2025-09-02","question":"What is the annual piano recital prize?","citation":null},
+  {"id":"near-negative","as_of":"2025-09-02","question":"What is the travel expense receipt threshold in euros?","citation":null},
+  {"id":"wrong-number","as_of":"2025-09-02","question":"Is the travel expense receipt threshold 30 credits?","citation":null},
+  {"id":"all-stopwords","as_of":"2025-09-02","question":"What is that?","citation":null}
+]

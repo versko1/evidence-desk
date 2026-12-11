@@ -1,0 +1,60 @@
+{
+  "documents": [
+    {
+      "id": "travel-expense",
+      "effective": "2025-01-01",
+      "sections": [
+        {"id": "receipt-threshold", "text": "A travel expense receipt is required for claims of 30 credits or more."},
+        {"id": "claim-deadline", "text": "A travel expense claim must be submitted within 14 calendar days of the return date."}
+      ]
+    },
+    {
+      "id": "travel-expense",
+      "effective": "2025-07-01",
+      "sections": [
+        {"id": "receipt-threshold", "text": "A travel expense receipt is required for claims of 50 credits or more."},
+        {"id": "claim-deadline", "text": "A travel expense claim must be submitted within 21 calendar days of the return date."}
+      ]
+    },
+    {
+      "id": "incident-response",
+      "effective": "2025-03-01",
+      "sections": [
+        {"id": "notice-clock", "text": "A severity-one incident notice must reach the on-call coordinator within 30 minutes of confirmation."},
+        {"id": "review-owner", "text": "The incident commander owns the post-incident review and records improvement actions."}
+      ]
+    },
+    {
+      "id": "backup-policy",
+      "effective": "2025-02-01",
+      "sections": [
+        {"id": "snapshot-retention", "text": "Daily backup snapshots are retained for 35 calendar days."},
+        {"id": "restore-exercise", "text": "A restore exercise runs every quarter on synthetic staging data. No customer exports are used."}
+      ]
+    },
+    {
+      "id": "access-review",
+      "effective": "2025-01-01",
+      "sections": [
+        {"id": "approval-owner", "text": "The system owner handles approval for an access request. Submitters cannot approve their own requests."},
+        {"id": "review-frequency", "text": "An access review runs every 90 calendar days for teams with elevated permissions."}
+      ]
+    },
+    {
+      "id": "merchandise-return",
+      "effective": "2025-04-15",
+      "sections": [
+        {"id": "refund-window", "text": "A merchandise refund request must be filed within 10 days of delivery."},
+        {"id": "return-label", "text": "The fulfillment team provides the merchandise return label after confirming the order number."}
+      ]
+    },
+    {
+      "id": "event-registration",
+      "effective": "2025-02-01",
+      "sections": [
+        {"id": "cancellation-cutoff", "text": "A fictional workshop registration cancellation must reach the event desk at least 4 days before the event."},
+        {"id": "capacity", "text": "Each workshop room has a capacity of 24 attendees."}
+      ]
+    }
+  ]
+}
