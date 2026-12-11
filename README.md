@@ -4,7 +4,11 @@ A local policy search tool that can answer for a date in the past. It quotes the
 
 The demo is a fictional company handbook. Ask about a travel receipt on June 30 and again on July 1. The right answer changes at midnight even though the question doesn't.
 
-## Try it
+## Try the browser version
+
+[Open Evidence Desk](https://versko1.github.io/evidence-desk/). Ask your own questions about the fictional handbook and change the effective date. The JavaScript version runs locally in your tab and uses a bundled copy of the sample handbook. It does not send questions to a backend. Run its test suite with `node --test tests/browser.test.mjs`.
+
+## Try it locally
 
 Use Python 3.10+ with an SQLite build that includes FTS5. No packages, API keys, accounts, downloads, or server are needed after cloning the repo.
 

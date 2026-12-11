@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Evidence Desk searches fictional policy documents for the date you choose and returns cited evidence.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Evidence Desk · Policy search</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="ui.mjs"></script>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="./">Evidence Desk</a><nav aria-label="Project links"><a href="https://versko1.github.io/">Portfolio</a><a href="https://github.com/versko1/evidence-desk">Source ↗</a></nav></header>
+<main class="wrap">
+<section class="hero">
+<p class="eyebrow">POLICY SEARCH / BROWSER EDITION</p>
+<h1>Which rule applies?</h1>
+<p>Ask about the fictional handbook. Move the date to see which revision applied, then check the sentence it quotes.</p>
+</section>
+<form id="search-form" class="panel">
+<div class="fields">
+<div><label for="query">Your question</label><input id="query" value="What is the travel expense receipt threshold?" maxlength="400" required autocomplete="off"></div>
+<div><label for="as-of">Policy date</label><input id="as-of" type="date" value="2025-07-01" required></div>
+<button class="primary" type="submit" id="ask" disabled>Find evidence</button>
+</div>
+<div class="samples" aria-label="Example questions">
+<button type="button" data-example="before">Before the revision</button>
+<button type="button" data-example="after">After the revision</button>
+<button type="button" data-example="unknown">No evidence</button>
+</div>
+<noscript><p>JavaScript is needed for local search. You can also run the Python CLI from the source repository.</p></noscript>
+</form>
+<section class="panel result" aria-labelledby="answer-title" aria-live="polite">
+<h2 id="answer-title">Answer</h2><p id="answer">Loading the sample handbook…</p><p id="citation"></p>
+<details id="trace-details" hidden><summary>Why this result?</summary><ol id="trace"></ol></details>
+</section>
+<p class="footnote">This browser edition runs searches in this tab against synthetic data. Questions are not sent to a server. It uses a JavaScript retrieval implementation; the repository also includes a Python/SQLite CLI for local corpora.</p>
+</main>
+</body>
+</html>
