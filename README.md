@@ -8,6 +8,16 @@ The demo is a fictional company handbook. Ask about a travel receipt on June 30 
 
 [Open Evidence Desk](https://versko1.github.io/evidence-desk/). Ask your own questions about the fictional handbook and change the effective date. The JavaScript version runs locally in your tab and uses a bundled copy of the sample handbook. It does not send questions to a backend. Run its test suite with `node --test tests/browser.test.mjs`.
 
+### Three questions to try
+
+| Effective date | Question | What you should see |
+| --- | --- | --- |
+| June 30, 2025 | What is the travel expense receipt threshold? | **30 credits**, cited to the January revision. |
+| July 1, 2025 | What is the travel expense receipt threshold? | **50 credits**, cited to the July revision. |
+| July 1, 2025 | What is the company dental coverage? | No answer. The sample handbook doesn't cover it. |
+
+Open the citation on either receipt answer to see exactly which policy section was used.
+
 ## Try it locally
 
 Use Python 3.10+ with an SQLite build that includes FTS5. No packages, API keys, accounts, downloads, or server are needed after cloning the repo.
