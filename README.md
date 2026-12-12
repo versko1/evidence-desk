@@ -1,5 +1,7 @@
 # Evidence Desk
 
+Project led by [Shauryalok Upadhyay](https://github.com/versko1).
+
 A local policy search tool that can answer for a date in the past. It quotes the applicable policy and shows where the quote came from. If the evidence is too weak, it says so rather than guessing.
 
 The demo is a fictional company handbook. Ask about a travel receipt on June 30 and again on July 1. The right answer changes at midnight even though the question doesn't.
