@@ -16,7 +16,7 @@ The demo is a fictional company handbook. Ask about a travel receipt on June 30 
 | July 1, 2025 | What is the travel expense receipt threshold? | **50 credits**, cited to the July revision. |
 | July 1, 2025 | What is the company dental coverage? | No answer. The sample handbook doesn't cover it. |
 
-Open the citation on either receipt answer to see exactly which policy section was used.
+Read the citation below either receipt answer for the policy section and revision date. Expand **Why this result?** to inspect how the passages ranked.
 
 ## Try it locally
 
