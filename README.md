@@ -33,6 +33,30 @@ python -m evidence_desk ask --db evidence.db --as-of 2025-07-01 "What is the com
 
 The first two results cite different revisions: **30 credits** and **50 credits**. The third refuses to answer. Add `--json` to an `ask` to see the citation range and why the other candidates did or didn't match.
 
+## Try your own policy locally
+
+Save this fictional example as `desk-policy.json`. If you add a revision later, keep the same document ID and give the new version a later effective date.
+
+```json
+{
+  "documents": [{
+    "id": "equipment-loans",
+    "effective": "2025-01-01",
+    "sections": [{
+      "id": "return-deadline",
+      "text": "A borrowed laptop must be returned within 7 calendar days."
+    }]
+  }]
+}
+```
+
+```sh
+python -m evidence_desk index --corpus desk-policy.json --db desk-policy.db
+python -m evidence_desk ask --db desk-policy.db --as-of 2025-01-01 "When must a borrowed laptop be returned?"
+```
+
+Expect **7 calendar days** and a citation to `equipment-loans@2025-01-01#return-deadline`. Run the same question with `--as-of 2024-12-31` and the tool should decline to answer because the policy wasn't effective yet. Use a new database filename to keep the sample index intact. Keep private policy files and their databases outside the repo. The browser demo still uses the bundled handbook.
+
 ## How it works
 
 1. **Index:** Validate the JSON and build an FTS5 index in a temporary SQLite file. Replace the old index only after the new one is complete.
