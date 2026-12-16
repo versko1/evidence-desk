@@ -31,7 +31,7 @@ python -m evidence_desk ask --db evidence.db --as-of 2025-07-01 "What is the tra
 python -m evidence_desk ask --db evidence.db --as-of 2025-07-01 "What is the company dental coverage?"
 ```
 
-The first two results cite different revisions: **30 credits** and **50 credits**. The third refuses to answer. Add `--json` to an `ask` to see the citation range and why the other candidates did or didn't match.
+The first two results cite different revisions: **30 credits** and **50 credits**. The third refuses to answer. If you omit `--as-of`, the CLI uses today’s date. Pass an explicit `--as-of YYYY-MM-DD` to reproduce a historical lookup. Add `--json` to an `ask` to see the citation range and why the other candidates did or didn't match.
 
 ## Try your own policy locally
 
