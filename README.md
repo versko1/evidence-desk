@@ -73,7 +73,7 @@ python -m unittest discover -s tests -v
 python -m evidence_desk evaluate --db evidence.db --cases data/eval.json
 ```
 
-The `evaluate` command exits with status `0` when every case passes and `1` when any case fails, so it can serve as a regression check in scripts or CI.
+The `evaluate` command exits with status `0` when every case passes, `1` when any case fails, and `2` for command or evaluation errors such as a missing cases file. Check standard error for the error message.
 
 The labeled fixtures check the answer or abstention, revision and citation, and an expected excerpt. This is a reproducible smoke test on synthetic policies, not a production accuracy claim. Modify a question in the fixture list and rerun it to see what breaks.
 
