@@ -39,6 +39,9 @@ python -m evidence_desk ask --db evidence.db --as-of 2025-07-01 "What is the com
 
 The first two results cite different revisions: **30 credits** and **50 credits**. The third refuses to answer. If you omit `--as-of`, the CLI uses today’s date. Pass an explicit `--as-of YYYY-MM-DD` to reproduce a historical lookup. Add `--json` to an `ask` to see the citation range and why the other candidates did or didn't match.
 
+
+If a script calls `ask --json`, read the `status` field to distinguish `answered` from `abstained`. Both results exit with status `0`. A command error, such as a missing database, exits with status `2` and prints a message to standard error.
+
 ## Try your own policy locally
 
 Save this fictional example as `desk-policy.json`. If you add a revision later, keep the same document ID and give the new version a later effective date.
