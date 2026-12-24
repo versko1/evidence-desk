@@ -24,6 +24,12 @@ Read the citation below either receipt answer for the policy section and revisio
 
 Use Python 3.10+ with an SQLite build that includes FTS5. No packages, API keys, accounts, downloads, or server are needed after cloning the repo.
 
+To check whether your Python installation supports FTS5, run the following command. It creates a table in memory and prints `FTS5 available` on success.
+
+```sh
+python -c "import sqlite3; sqlite3.connect(':memory:').execute('CREATE VIRTUAL TABLE fts_check USING fts5(text)'); print('FTS5 available')"
+```
+
 ```sh
 python -m evidence_desk index --corpus data/policies.json --db evidence.db
 python -m evidence_desk ask --db evidence.db --as-of 2025-06-30 "What is the travel expense receipt threshold?"
