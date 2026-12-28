@@ -61,7 +61,7 @@ python -m evidence_desk index --corpus desk-policy.json --db desk-policy.db
 python -m evidence_desk ask --db desk-policy.db --as-of 2025-01-01 "When must a borrowed laptop be returned?"
 ```
 
-Expect **7 calendar days** and a citation to `equipment-loans@2025-01-01#return-deadline`. Run the same question with `--as-of 2024-12-31` and the tool should decline to answer because the policy wasn't effective yet. Use a new database filename to keep the sample index intact. Keep private policy files and their databases outside the repo. The browser demo still uses the bundled handbook.
+Expect **7 calendar days** and a citation to `equipment-loans@2025-01-01#return-deadline`. Run the same question with `--as-of 2024-12-31` and the tool should decline to answer because the policy wasn't effective yet. Each `index` run builds the database from the supplied corpus and replaces the file at `--db` when the build succeeds. To keep the sample index, use a different database filename for your own corpus. Keep private policy files and their databases outside the repo. The browser demo still uses the bundled handbook.
 
 ## How it works
 
