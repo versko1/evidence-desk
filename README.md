@@ -83,6 +83,8 @@ The `evaluate` command exits with status `0` when every case passes, `1` when an
 
 The labeled fixtures check the answer or abstention, revision and citation, and an expected excerpt. This is a reproducible smoke test on synthetic policies, not a production accuracy claim. Modify a question in the fixture list and rerun it to see what breaks.
 
+For CI or a local script, `evaluate` exits with code `0` when all cases pass, `1` when any case fails, and `2` for input or database errors. To investigate a failed run, look for `"correct": false` in the JSON `details` array. Each entry shows the case ID, expected and actual status, and any returned citation.
+
 ## Where it falls short
 
 - Character trigrams fix some misspellings, but unfamiliar synonyms are hard.
