@@ -43,6 +43,8 @@ The first two results cite different revisions: **30 credits** and **50 credits*
 
 Save this fictional example as `desk-policy.json`. If you add a revision later, keep the same document ID and give the new version a later effective date.
 
+Each revision is a complete version of the policy. Include every section that should apply on the new effective date, including sections whose wording stays the same. If the July revision omits `return-deadline`, that section can still be found in a June lookup, and it drops out of searches from July onward until a later revision includes it again.
+
 ```json
 {
   "documents": [{
